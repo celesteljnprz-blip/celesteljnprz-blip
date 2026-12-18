@@ -1,2 +1,2 @@
-# github.com-celesteljnprz-blip
+# celesteljnprz-blip
 Professional and scientific profile
