@@ -1,5 +1,4 @@
 # celesteljnprz-blip
-Professional and scientific profile
 Celeste Luján Pérez, PhD
 
 Biomedical Scientist | Virology | Molecular Diagnostics | Cell Culture | Scientific Research and Evaluation
@@ -8,7 +7,7 @@ I am a biomedical scientist with a PhD in Virology and a Master's degree in Mole
 
 My professional work at the National Institute of Infectious Diseases (INEI–ANLIS, Argentina) combines experimental research, analytical method validation, scientific evaluation, and postgraduate education.
 
-##Scientific Expertise
+Scientific Expertise
 
 Molecular virology, including HHV-8/KSHV research and quantitative PCR validation.
 
@@ -20,7 +19,7 @@ Scientific manuscript review, graduate thesis supervision, and academic assessme
 
 Laboratory standardization, biosafety, and biological collection management.
 
-##Research and Academic Experience
+Research and Academic Experience
 
 Author and co-author of peer-reviewed scientific publications in virology and microbiology.
 
@@ -30,13 +29,13 @@ Postgraduate lecturer in molecular microbiology and clinical microbiology.
 
 Experience training laboratory professionals, researchers, and postgraduate students.
 
-##Artificial Intelligence and Digital Tools
+Artificial Intelligence and Digital Tools
 
 I use AI-assisted tools to support critical review and editing of scientific manuscripts, thesis drafts, and educational materials, while independently verifying scientific accuracy, methodological consistency, and supporting evidence.
 
 I also incorporate digital assessment tools into scientific teaching and professional training.
 
-##Scientific Software Project
+Scientific Software Project
 
 CryoMapHub — A laboratory information management project focused on biological collections, cryogenic storage, sample traceability, and quality management.
 
@@ -44,6 +43,6 @@ The project integrates laboratory expertise with digital tools to support the ma
 
 CryoMapHub is maintained in a private repository.
 
-##Professional Interests
+Professional Interests
 
 Scientific quality assurance, evaluation of AI-generated biological content, evidence-based reasoning, research methodology, and applications of artificial intelligence in biomedical sciences.
