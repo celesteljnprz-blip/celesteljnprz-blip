@@ -32,6 +32,17 @@ I also incorporate digital assessment tools into scientific teaching and profess
 **CryoMapHub** — A laboratory information management project focused on biological collections, cryogenic storage, sample traceability, and quality management.
 
 The project integrates laboratory expertise with digital tools to support the management of cell lines, microorganisms, and clinical samples.
+Scientific Software Project — CryoMapHub
+
+CryoMapHub is a laboratory information management application that I designed to support the organization, traceability, and quality management of biological collections.
+
+The project covers cell lines, viral, bacterial and fungal strains, and clinical samples, including cryogenic storage and inventory management.
+
+It combines my experience in laboratory management, biological collections, and quality assurance with AI-assisted software development.
+
+Project: CryoMapHub web application
+
+Source code maintained in a private GitHub repository.
 
 *CryoMapHub is maintained in a private repository.*
 
